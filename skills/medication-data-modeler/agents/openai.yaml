@@ -1,0 +1,4 @@
+﻿display_name: Medication Data Modeler
+short_description: Updates medication tracker models and storage mappings safely.
+default_prompt: Update the medication app data model and persist changes through schema, repositories, and tests.
+

@@ -1,0 +1,4 @@
+﻿display_name: Notification Debugger
+short_description: Troubleshoots local medication reminder behavior by platform.
+default_prompt: Diagnose why reminder notifications are not behaving correctly and propose a fix.
+

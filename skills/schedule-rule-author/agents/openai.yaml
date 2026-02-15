@@ -1,0 +1,4 @@
+﻿display_name: Schedule Rule Author
+short_description: Implements medication timing logic for fixed and interval schedules.
+default_prompt: Add or adjust schedule rule generation and verify due or overdue behavior.
+

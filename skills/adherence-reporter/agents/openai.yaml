@@ -1,0 +1,4 @@
+﻿display_name: Adherence Reporter
+short_description: Produces adherence summaries from schedule occurrences and logs.
+default_prompt: Calculate and present adherence metrics for the medication tracker app.
+
